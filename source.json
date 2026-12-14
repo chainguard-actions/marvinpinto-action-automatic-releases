@@ -4,8 +4,13 @@
   "version": "v1.2.1",
   "commit_sha": "919008cf3f741b179569b7a6fb4d8860689ab7f0",
   "url": "https://github.com/marvinpinto/action-automatic-releases",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/marvinpinto/action-automatic-releases/v1.2.1/sha256-2e2b90a6d1e0264eb35cacc26b6ffec87b18ff53ff8bb196fd4213ce22495b59.tar.gz",
+    "sha256": "2e2b90a6d1e0264eb35cacc26b6ffec87b18ff53ff8bb196fd4213ce22495b59",
+    "size_bytes": 306866
+  }
 }
